@@ -32,3 +32,5 @@ tests/bcl-test/SystemCoreXunit*.csproj
 tests/bcl-test/SystemXunit.csproj
 global.json
 
+config.bat
+node_modules
